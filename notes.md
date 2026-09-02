@@ -1,2 +1,3 @@
 # notes
 - 2026-09-02 22:39 links
+- 2026-09-02 20:30 experiments
