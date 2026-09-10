@@ -26,3 +26,4 @@
 - 2026-09-10 17:58 todolist
 - 2026-09-10 10:28 experiments
 - 2026-09-10 10:34 tweak
+- 2026-09-10 08:44 update readme
