@@ -324,3 +324,4 @@
 - 2026-11-03 11:50 update readme
 - 2026-11-03 16:35 experiments
 - 2026-11-03 12:20 config 6
+- 2026-11-03 10:00 scripts
